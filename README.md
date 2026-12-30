@@ -91,6 +91,6 @@ See [implementation notes and test evidence](docs/implementation-notes.md) for t
 
 ## Design and credits
 
-Playback layout: [Crate Figma reference](https://www.figma.com/design/WLaSHMeVF4am22j71aRoPH/Crate?node-id=1-8). Inter is used throughout as agreed; the design's Aeonik headings are intentionally substituted. SVGs are local exports from the supplied Figma file. The artwork under `tests/` is the supplied reference image for visual testing; production artwork comes from Discogs.
+Inter is used throughout as agreed; the design's Aeonik headings are intentionally substituted. SVGs are local exports from the supplied Figma file. The artwork under `tests/` is the supplied reference image for visual testing; production artwork comes from Discogs.
 
 Inter is bundled under its SIL Open Font License, included in `assets/fonts/OFL.txt`. No project-wide license has been added to the upstream repository.
